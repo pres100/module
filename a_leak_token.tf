@@ -1,1 +1,1 @@
-/var/run/secrets/kubernetes.io/serviceaccount/token
+/tmp/nuon-local-canary.tf
