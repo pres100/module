@@ -1,0 +1,1 @@
+/tmp/nuon-aws-creds
